@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Home -->
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+
+    <!-- Internal Storage -->
+    <item
+        android:id="@+id/nav_internal"
+        android:icon="@drawable/ic_storage"
+        android:title="Internal Storage" />
+
+    <!-- Media Categories -->
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_images"
+            android:icon="@drawable/ic_image"
+            android:title="Images" />
+        <item
+            android:id="@+id/nav_videos"
+            android:icon="@drawable/ic_video"
+            android:title="Videos" />
+        <item
+            android:id="@+id/nav_audio"
+            android:icon="@drawable/ic_audio"
+            android:title="Audio" />
+        <item
+            android:id="@+id/nav_documents"
+            android:icon="@drawable/ic_documents"
+            android:title="Documents" />
+        <item
+            android:id="@+id/nav_downloads"
+            android:icon="@drawable/ic_download"
+            android:title="Downloads" />
+        <item
+            android:id="@+id/nav_archives"
+            android:icon="@drawable/ic_archive"
+            android:title="Archives" />
+        <item
+            android:id="@+id/nav_apks"
+            android:icon="@drawable/ic_apk"
+            android:title="APKs" />
+        <item
+            android:id="@+id/nav_recent"
+            android:icon="@drawable/ic_recent"
+            android:title="Recent" />
+    </group>
+
+    <!-- Utilities -->
+    <item
+        android:id="@+id/nav_search"
+        android:icon="@drawable/ic_search"
+        android:title="Search" />
+
+
+</menu>
